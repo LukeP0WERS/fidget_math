@@ -1,6 +1,6 @@
 [package]
 name = "fidget_math"
-version = "0.5.0"
+version = "0.6.0"
 edition = "2021"
 authors = ["Luke Powers"]
 description = "glam vector types for tree construction with fidget"
@@ -9,7 +9,7 @@ license = "MIT"
 readme = "README.md"
 
 [dependencies]
-fidget = "0.5"
+fidget = "0.6"
 
 [workspace]
 members = [
